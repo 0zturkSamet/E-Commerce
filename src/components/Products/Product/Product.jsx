@@ -16,9 +16,8 @@ const Product = ({ product }) => {
     <Card className={classes.root}>
       <CardMedia
         className={classes.media}
-        image=""
-        title={product.name}
         image={product.image}
+        title={product.name}
       />
       <CardContent>
         <div className={classes.cardContent}>
@@ -31,7 +30,7 @@ const Product = ({ product }) => {
           {product.description}
         </Typography>
       </CardContent>
-      <CardActions disableSpacing className={classes.CardActions}>
+      <CardActions disableSpacing className={classes.cardActions}>
         <IconButton aria-label="add to Cart">
           <AddShoppingCart />
         </IconButton>
