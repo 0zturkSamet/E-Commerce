@@ -1,14 +1,14 @@
 import React from "react";
 import {
   AppBar,
-  ToolBar,
+  Toolbar,
   IconButton,
   Badge,
   MenuItem,
   Menu,
   Typography,
 } from "@material-ui/core";
-import { CallMissedSharp, ShoppingCart } from "@material-ui/icons";
+import { ShoppingCart } from "@material-ui/icons";
 import useStyles from "./styles";
 import logo from "../../../assets/commerce.png";
 
@@ -18,10 +18,10 @@ const Navbar = () => {
     <>
       <AppBar
         position="fixed"
-        className={CallMissedSharp.appBar}
+        className={classes.appBar}
         color="inherit"
       >
-        <ToolBar>
+        <Toolbar>
           <Typography variant="h6" className={classes.title} color="inherit">
             <img
               src={logo}
@@ -39,7 +39,7 @@ const Navbar = () => {
               </Badge>
             </IconButton>
           </div>
-        </ToolBar>
+        </Toolbar>
       </AppBar>
     </>
   );
